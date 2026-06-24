@@ -1,0 +1,17 @@
+[package]
+name = "jptr-resolver"
+version = "0.1.0"
+edition = "2021"
+authors = ["E. Foster"]
+description = "Resolve JSON Pointer paths against a JSON document"
+license = "MIT"
+
+[lib]
+name = "jptr_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "jptr"
+path = "src/main.rs"
+
+[dependencies]
